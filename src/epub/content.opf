@@ -31,9 +31,9 @@
 		<dc:title id="title">From the Earth to the Moon</dc:title>
 		<meta property="file-as" refines="#title">From the Earth to the Moon</meta>
 		<dc:subject id="subject-1">Science fiction, French - Translations into English</dc:subject>
-		<dc:subject id="subject-2">Engineering mathematics</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh89006393</meta>
+		<dc:subject id="subject-2">Engineering mathematics</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85043235</meta>
 		<meta property="schema:genre">Fiction</meta>
